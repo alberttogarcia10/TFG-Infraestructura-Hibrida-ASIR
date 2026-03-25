@@ -3,7 +3,7 @@
 Diseño y despliegue de una arquitectura de red que conecta un entorno local (Hyper-V) con la nube pública (AWS).
 
 ## Arquitectura de Red
-![Diagrama de Red](./imagen.png)
+![Arquitectura de Red](./DiagramaRed-TFG.png)
 
 ## Tecnologías Utilizadas
 * **Cloud:** AWS (VPC, EC2, S3, Bastion).
